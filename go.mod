@@ -2,7 +2,7 @@ module github.com/jules/chain-commit
 
 go 1.27.5
 
-require github.com/tmc/langchaingo v0.1.16
+require github.com/tmc/langchaingo v0.1.17
 
 require (
 	cloud.google.com/go v0.123.0 // indirect
