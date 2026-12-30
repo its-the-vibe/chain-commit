@@ -67,6 +67,8 @@ github.com/googleapis/gax-go/v2 v2.14.1 h1:hb0FFeiPaQskmvakKu5EbCbpntQn48jyHuvrk
 github.com/googleapis/gax-go/v2 v2.14.1/go.mod h1:Hb/NubMaVM88SrNkvl8X/o8XWwDJEPqouaLeN2IUxoA=
 github.com/googleapis/gax-go/v2 v2.24.0 h1:myMaPYyF9MecEmvQqMqomIwn9t/4KCZN9qnwsS76wlg=
 github.com/googleapis/gax-go/v2 v2.24.0/go.mod h1:IaTHBDd7NHxSCiu0vEs8pQZu4dGZrWwuSoxCnk16OFM=
+github.com/googleapis/gax-go/v2 v2.26.2 h1:ydkmNXxj7bEmmeK5AihkKnWxyOyBR9TDebvp5L5izk8=
+github.com/googleapis/gax-go/v2 v2.26.2/go.mod h1:sMKqnMesnKH+3wiRJROcttA+cJoZoGbZl1vDQ8XYtGk=
 github.com/pkoukk/tiktoken-go v0.1.6 h1:JF0TlJzhTbrI30wCvFuiw6FzP2+/bR+FIxUdgEAcUsw=
 github.com/pkoukk/tiktoken-go v0.1.6/go.mod h1:9NiV+i9mJKGj1rYOT+njbv+ZwA/zJxYdewGl6qVatpg=
 github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 h1:Jamvg5psRIccs7FGNTlIRMkT8wgtp5eCXdBlqhYGL6U=
@@ -83,6 +85,8 @@ github.com/tmc/langchaingo v0.1.17 h1:/cX8VoqWcDnfIV4jqphHqX9tRT1RYvPEdspR3NhkVd
 github.com/tmc/langchaingo v0.1.17/go.mod h1:L76vco4Slaz/X9P3G2zNhaBOLiYjeB5YVteS9ZTqLhc=
 github.com/tmc/langchaingo v0.1.18 h1:TUXY5N32jNnQE/791dtTlXRpc3Y4X2yHwXQw3SgUF2Q=
 github.com/tmc/langchaingo v0.1.18/go.mod h1:Wbcc+M+W+VS27ZcfF1Pxvn4E1JBTBMIN4PQdUjR+fJs=
+github.com/tmc/langchaingo v0.1.22 h1:rlrD4nhNAj/YeA1eOH5/N4EAf1PxgnjwY/rZJI2ADzA=
+github.com/tmc/langchaingo v0.1.22/go.mod h1:fdAuPoi8qzMceSZJPR7/Xzx99Ml7IbpGs/4nPepL77I=
 go.opentelemetry.io/auto/sdk v1.1.0 h1:cH53jehLUN6UFLY71z+NDOiNJqDdPRaXzTel0sJySYA=
 go.opentelemetry.io/auto/sdk v1.1.0/go.mod h1:3wSPjt5PWp2RhlCcmmOial7AvC4DQqZb7a7wCow3W8A=
 go.opentelemetry.io/auto/sdk v1.2.1 h1:jXsnJ4Lmnqd11kwkBV2LgLoFMZKizbCi5fNZ/ipaZ64=
